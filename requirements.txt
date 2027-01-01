@@ -8,7 +8,7 @@ backcall==0.2.0
 backports==1.0
 backports.functools_lru_cache==1.6.4
 beautifulsoup4==4.11.1
-bleach==5.0.1
+bleach==6.4.0
 bzip2==1.0.8
 ca-certificates==2022.9.14
 cffi==1.15.1
