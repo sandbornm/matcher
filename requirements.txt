@@ -77,7 +77,7 @@ pure_eval==0.2.2
 py-heat==0.0.6
 py-heat-magic==0.0.2
 pycparser==2.21
-pygments==2.13.0
+pygments==2.20.0
 pyparsing==3.0.9
 pyrsistent==0.18.1
 python==3.10.6
