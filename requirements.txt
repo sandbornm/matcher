@@ -42,7 +42,7 @@ libsodium==1.0.18
 libsqlite==3.39.3
 libzlib==1.2.12
 line-profiler==3.5.1
-lxml==4.9.1
+lxml==6.1.0
 markupsafe==2.1.1
 matplotlib==3.6.0
 matplotlib-inline==0.1.6
